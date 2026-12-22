@@ -95,8 +95,8 @@ La aplicación usa una arquitectura cliente-servidor que separa la interfaz de u
 
 ## Desarrollo
 
-**Idea y Backend:** Nancy Elena del Valle Vera.
-**Frontend:** Kiro
+- **Idea y Backend:** Nancy Elena del Valle Vera.
+- **Frontend:** Kiro
 
 ## Links
 
