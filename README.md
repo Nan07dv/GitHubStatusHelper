@@ -24,8 +24,8 @@ descripcion-corta: >
   seleccionar la operación deseada (`git add` o `git restore --staged`) y definir cuántos archivos se incluirán en cada comando para 
   facilitar su ejecución.
 
-demo_url: "https://githubstatushelper-front.onrender.com/"
-repository_url: "https://github.com/Nan07dv/GitHubStatusHelper"
+demo-url: "https://githubstatushelper-front.onrender.com/"
+repositorio-url: "https://github.com/Nan07dv/GitHubStatusHelper"
 ---
 
 # GitStatus Helper
@@ -68,7 +68,7 @@ El procesamiento se divide en las siguientes etapas:
 4. **Generación de comandos:** Las rutas identificadas se agrupan de acuerdo con la cantidad configurada y se construyen los comandos correspondientes.
 5. **Presentación de resultados:** Los comandos generados se muestran al usuario para que pueda copiarlos y ejecutarlos desde su terminal.
 
-### Architecture
+### Arquitectura
 
 La aplicación usa una arquitectura cliente-servidor que separa la interfaz de usuario del procesamiento de la información.
 
@@ -100,5 +100,5 @@ La aplicación usa una arquitectura cliente-servidor que separa la interfaz de u
 
 ## Links
 
-- **Live Demo:** [Open Application](https://githubstatushelper-front.onrender.com/)
-- **Source Code:** [GitHub Repository](https://github.com/Nan07dv/GitHubStatusHelper)
+- **Live Demo:** [Despliegue en Render](https://githubstatushelper-front.onrender.com/)
+- **Codigo Fuente:** [Repositorio de GitHub](https://github.com/Nan07dv/GitHubStatusHelper)
