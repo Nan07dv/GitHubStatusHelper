@@ -91,7 +91,7 @@ La aplicación usa una arquitectura cliente-servidor que separa la interfaz de u
 
 ## Screenshots
 
-![Captura de pantalla](Source\img\GitStatusHelper-Demo.png)
+![Captura de pantalla](./Source/img/GitStatusHelper-Demo.png)
 
 ## Desarrollo
 
